@@ -22,6 +22,6 @@ Then copy the following files to [the folder that contains the Inno Setup Script
 https://dotnet.microsoft.com/download/dotnet  
 Then open the project file [installer_configuration.iss](https://github.com/bigbamboo-jp/cloud-ocr-snip/blob/main/installer_configuration.iss) and replace the above information about the project file with the information in the file you copied.  
 Finally, "Compile" will generate the installer.
-## Export icon image
-The icon image project file can be opened with the paid software Affinity Designer.  
+## Export icon images
+icon image project files can be opened with the paid software Affinity Designer.  
 https://affinity.serif.com/designer/
