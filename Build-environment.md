@@ -16,7 +16,6 @@ Release build: dotnet build --configuration Release
 Please install Inno Setup first.  
 https://jrsoftware.org/isdl.php  
 Then copy the following files to [the folder that contains the Inno Setup Script](https://github.com/bigbamboo-jp/cloud-ocr-snip/tree/main).  
-* .NET Desktop Runtime (x86)  
 * .NET Desktop Runtime (x64)  
 
 https://dotnet.microsoft.com/download/dotnet  
