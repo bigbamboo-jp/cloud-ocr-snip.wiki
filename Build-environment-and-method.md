@@ -8,7 +8,7 @@ You also need to select ".NET desktop development" in the workload selection dur
 [https://visualstudio.microsoft.com/downloads/](https://visualstudio.microsoft.com/downloads/)  
 After the installation is complete, open the project file "[Cloud OCR Snip.sln](https://github.com/bigbamboo-jp/cloud-ocr-snip/blob/main/Cloud%20OCR%20Snip/Cloud%20OCR%20Snip.sln)" and publish it.
 ### When using commands
-Open a console and set the current directory to [the folder that contains the C# project file](https://github.com/bigbamboo-jp/cloud-ocr-snip/tree/main/Cloud%20OCR%20Snip/Cloud%20OCR%20Snip).  
+Open a console and set the current directory to the [folder that contains the C# project file](https://github.com/bigbamboo-jp/cloud-ocr-snip/tree/main/Cloud%20OCR%20Snip/Cloud%20OCR%20Snip).  
 Then publish it by running the following command:  
 ```
 dotnet publish /p:PublishProfile="Properties\PublishProfiles\FolderProfile.pubxml"
