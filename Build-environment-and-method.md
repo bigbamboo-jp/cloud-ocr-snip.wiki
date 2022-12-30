@@ -18,5 +18,5 @@ Please install Inno Setup first.
 [https://jrsoftware.org/isdl.php](https://jrsoftware.org/isdl.php)  
 After the installation is complete, open the installer configuration file that you will create and compile it.
 ## Export the icon
-icon image project files can be opened with the paid software Affinity Designer 2.  
+icon image project files can be opened with the paid software "Affinity Designer 2".  
 [https://affinity.serif.com/designer/](https://affinity.serif.com/designer/)
