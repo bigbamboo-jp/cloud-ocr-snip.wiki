@@ -1,6 +1,6 @@
 ## Build the application
 Please install the SDK first.  
-Version 6.0 or higher is required to build this project.  
+Version 8.0 or higher is required to build this project.  
 [https://dotnet.microsoft.com/download/dotnet](https://dotnet.microsoft.com/download/dotnet)
 ### When using Visual Studio
 Visual Studio 2022 or a later version is required to build this project.  
